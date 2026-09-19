@@ -1,1 +1,13 @@
-Welcome to the projeto_de_software_entrega2 wiki!
+# N1 - Entrega 2 - Diagrama de Classes de Domínio
+
+## Participantes:
+
+Turma: 04P
+
+Nome: Gustavo Rodrigues Alberto   
+RA: 10738010
+
+Nome: Gabriel Mello Aristides   
+RA: 10736402
+
+## Diagrama de Classes de Domínio do projeto
